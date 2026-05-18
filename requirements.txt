@@ -1,0 +1,13 @@
+xgboost
+shap
+scikit-learn
+pandas
+numpy
+tensorflow
+streamlit
+matplotlib
+seaborn
+requests
+beautifulsoup4
+openpyxl
+playwright

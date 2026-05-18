@@ -1,0 +1,19 @@
+# Screenshot Manifest
+
+- 图3-1: `fig3-1_url_length_distribution.png`
+- 图3-2: `fig3-2_ssl_age_mismatch_boxplot.png`
+- 图3-3: `fig3-3_url_entropy_kde.png`
+- 图3-4: `fig3-4_feature_correlation_heatmap.png`
+- 图3-5: `fig3-5_xgboost_model_structure.png`
+- 图3-6: `fig3-6_shap_global_importance.png`
+- 图3-7: `fig3-7_shap_waterfall_single_phishing.png`
+- 图3-8: `fig3-8_roc_compare_five_models.png`
+- 图4-1: `fig4-1_xgboost_roc_auc.png`
+- 图4-2: `fig4-2_xgboost_confusion_matrix.png`
+- 图4-5: `fig4-5_shap_global_importance_top10.png`
+- 图4-6: `fig4-6_shap_dependence_sslfinal_state.png`
+- 图4-7: `fig4-7_pdp_url_length.png`
+- 图4-8: `fig4-8_system_home_url_input.png`
+- 图4-9: `fig4-9_detection_result_page.png`
+- 图4-10: `fig4-10_batch_detection_page.png`
+- 图4-11: `fig4-11_history_and_feature_compare.png`
